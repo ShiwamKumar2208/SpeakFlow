@@ -1,5 +1,7 @@
 # SpeakFlow
 
+https://pypi.org/project/speakflow/
+
 Turn `print()` into speech — without the pain.
 
 ```python

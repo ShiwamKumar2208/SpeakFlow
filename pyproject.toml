@@ -1,0 +1,18 @@
+[project]
+name = "speakflow"
+version = "1.2.1"
+description = "Real-time speech output engine for Python"
+authors = [{name="Shiwam Kumar"}]
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "TTS",
+    "sounddevice",
+    "numpy",
+    "scipy"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
